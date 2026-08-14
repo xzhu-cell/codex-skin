@@ -1,0 +1,21 @@
+{
+  "name": "codex-skin",
+  "version": "0.1.0",
+  "description": "A tiny Codex AGENTS.md skin switcher.",
+  "type": "module",
+  "bin": {
+    "codex-skin": "./bin/codex-skin.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "codex",
+    "agents-md",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
